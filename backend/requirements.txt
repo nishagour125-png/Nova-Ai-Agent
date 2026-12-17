@@ -1,0 +1,7 @@
+# Planned backend packages. Nothing here is installed yet.
+# Versions will be pinned when the first working slice is built.
+#
+# fastapi
+# uvicorn
+# python-dotenv
+# pydantic-settings
